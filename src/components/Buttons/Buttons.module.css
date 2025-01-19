@@ -1,0 +1,65 @@
+button {
+  border: 0;
+  border-radius: 0.25rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0.6rem 1rem;
+  border-right: 1px #fff solid;
+  border-left: 1px #fff solid;
+}
+
+button:focus,
+button:active {
+  outline: none !important;
+  box-shadow: none;
+}
+
+button:hover,
+button:hover {
+  text-decoration: underline;
+}
+
+.buttons button,
+.tabs button {
+  background-color: #d8e1e8;
+  
+}
+
+
+.tabsTable button {
+  background-color: #eaeaea;
+}
+
+.buttons .active {
+  background-color: #3a3a3a;
+  color: #fff;
+}
+
+.tabsTable .active,
+.tabs .active {
+  background-color: #fff;
+}
+
+/* Media queries */
+@media (min-width: 320px) {
+  button {
+    border-radius: 0;
+    font-size: 0.6rem;
+  }
+}
+
+@media (max-width: 380px) {
+  button {
+    width: 100%;
+    border: 1px solid #3a3a3a;
+  }
+}
+
+@media (min-width: 480px) {
+  button {
+    border-radius: 0;
+    font-size: 0.9rem;
+  }
+}

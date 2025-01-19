@@ -1,0 +1,21 @@
+.footer {
+  flex-shrink: 0;
+  background-color: #1d1d1b;
+  color: white;
+  height: 200px;
+  display: flex;
+  align-items: center;
+}
+
+@media (min-width: 320px) {
+  .footer {
+    justify-content: center;
+  }
+}
+
+@media (min-width: 768px) {
+  .footer {
+    justify-content: flex-start;
+    padding: 20px 0 0 20px;
+  }
+}

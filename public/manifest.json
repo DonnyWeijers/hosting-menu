@@ -1,0 +1,22 @@
+
+{
+  "short_name": "Hosting",
+  "name": "Hosting Menukaart",
+  "theme_color": "#e04840",
+  "background_color": "#ffffff",
+  "display": "minimal-ui",
+  "Scope": "/",
+  "start_url": "/",
+  "icons": [{
+    "src": "assets/logo.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  },
+  {
+    "src": "\/assets\/favicons\/favicon-example.svg",
+    "sizes": "32x32",
+    "type": "image\/png",
+    "density": "0.75"
+  }
+]
+}

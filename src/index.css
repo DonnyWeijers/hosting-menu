@@ -1,0 +1,250 @@
+/* fonts */
+@font-face {
+  font-family: "DINPro Light";
+  font-style: normal;
+  font-weight: normal;
+  src: local("DINPro Light"), url("./fonts/DINPro-Light tr.woff") format("woff");
+}
+
+@font-face {
+  font-family: "DINPro Medium";
+  font-style: normal;
+  font-weight: normal;
+  src: local("DINPro Medium"),
+    url("./fonts/DINPro-Medium tr.woff") format("woff");
+}
+
+@font-face {
+  font-family: "DINPro Bold";
+  font-style: normal;
+  font-weight: normal;
+  src: local("DINPro Bold"), url("./fonts/DINPro-Bold tr.woff") format("woff");
+}
+
+@font-face {
+  font-family: "DINPro Black";
+  font-style: normal;
+  font-weight: normal;
+  src: local("DINPro Black"), url("./fonts/DINPro-Black tr.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Proxima Nova Light";
+  font-style: normal;
+  font-weight: normal;
+  src: local("DINPro Black"),
+    url("./fonts/Proxima Nova Light.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Proxima Nova Reg";
+  font-style: normal;
+  font-weight: normal;
+  src: local("DINPro Black"),
+    url("./fonts/Proxima Nova Reg.woff") format("woff");
+}
+
+h1 {
+  letter-spacing: 0.01rem;
+}
+
+h2 {
+  margin-top: 1rem;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  font-family: "Proxima Nova Light";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 1.2rem;
+}
+
+/* Footer sticks to bottom */
+.Site {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.Site-content {
+  flex: 1 0 auto;
+  width: 100%;
+}
+
+.Site-content:after {
+  content: "\00a0";
+  display: block;
+  height: 0;
+  visibility: hidden;
+}
+
+/* Media queries */
+@media (min-width: 320px) {
+  h1 {
+    font-size: 1.2rem;
+    font-family: "DINPro Bold";
+    padding: 2rem 0 1rem 0;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+  h3 {
+    font-size: 1rem;
+    padding: 2rem 0 1rem 0;
+  }
+  h4 {
+    font-size: 0.9rem;
+    padding: 2rem 0 0.5rem 0;
+  }
+
+  p,
+  table {
+    font-size: 0.9rem;
+    padding: 0.5rem 0 0.5rem 0;
+  }
+
+  table {
+    width: 100%;
+    border-spacing: 0px;
+    text-align: left;
+  }
+
+  thead {
+    background-color: #dee7ed;
+  }
+
+  tbody {
+    background-color: #eaf5fc;
+  }
+
+  th,
+  td {
+    padding: 1.25rem 0.9375rem;
+    width: 7rem;
+  }
+}
+
+@media (min-width: 480px) {
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+  }
+  h3 {
+    font-size: 1.1rem;
+  }
+  h4 {
+    font-size: 1rem;
+  }
+
+  p,
+  table {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  h1,
+  h2,
+  h3,
+  h4,
+  table,
+  p {
+    padding: 0.5rem 1.2rem;
+  }
+}
+
+@media (min-width: 768px) {
+  button {
+    min-width: 8rem;
+  }
+}
+
+@media (min-width: 992px) {
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+  h3 {
+    font-size: 1.2rem;
+  }
+  h4 {
+    font-size: 1.1rem;
+  }
+
+  p,
+  table {
+    font-size: 1.1rem;
+  }
+}
+
+@media (min-width: 1200px) {
+}
+
+@media (min-width: 1800px) {
+}
+
+@media (min-width: 2047px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+  h3 {
+    font-size: 1.4rem;
+  }
+  h4 {
+    font-size: 1.3rem;
+  }
+
+  p,
+  table {
+    font-size: 1.3rem;
+  }
+
+  th, td{
+    width: 8rem;
+    }
+
+}
+
+@media (min-width: 3839px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+  h3 {
+    font-size: 1.8rem;
+  }
+  h4 {
+    font-size: 1.7rem;
+  }
+
+  p,
+  table {
+    font-size: 1.7rem;
+  }
+ 
+  th, td{
+  width: 10rem;
+  }
+
+}
+
