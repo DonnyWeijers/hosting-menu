@@ -1,75 +1,26 @@
 # Hosting menu
-I created this React application in 2019/2020 during my internship at Redkiwi. It served as an internal hosting menu using real data. All the data was anonymized to lorem ipsum and fictitious words, and the commit history was also removed.
-___
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React app that shows the hosting options per environment. I built it in 2019/2020 during my internship at Redkiwi, as an internal menu on real data. In this public copy all data is replaced with lorem ipsum and made-up words, and the commit history is removed.
 
-## Available Scripts
+The code dates from that time: it uses React 16 and Create React App (`react-scripts` 3.3.0).
 
-In the project directory, you can run:
+## Run it
 
+`react-scripts` 3 needs the OpenSSL legacy provider on Node 17 and newer. Without it the build stops with `ERR_OSSL_EVP_UNSUPPORTED`.
 
-### `export NODE_OPTIONS=--openssl-legacy-provider`
+```bash
+npm ci
+export NODE_OPTIONS=--openssl-legacy-provider
+npm start        # development server on http://localhost:3000
+npm run build    # production build in build/
+```
 
-### `npm start -openssl-legacy-provider`
+There are no tests.
 
-Runs the app in the development mode.<br />
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## Where things are
 
-The page will reload if you make edits.<br />
-You will also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.<br />
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.<br />
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.<br />
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (Webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/code-splitting
-
-### Analyzing the Bundle Size
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size
-
-### Making a Progressive Web App
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app
-
-### Advanced Configuration
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/advanced-configuration
-
-### Deployment
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/deployment
-
-### `npm run build` fails to minify
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
+| Path | What |
+|---|---|
+| `src/data/hostingData.js` | All texts, tables and buttons |
+| `src/contexts/HostingContext.js` | The current choices: environment, hosting type, CMS, supplier |
+| `src/components/` | Header, main page, buttons, tables, footer |
